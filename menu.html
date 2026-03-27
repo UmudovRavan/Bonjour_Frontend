@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="az" class="dark">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonjour Baku - Menu</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;700&family=Manrope:wght@200;300;400;600;800&family=Raleway:wght@300&display=swap" rel="stylesheet">
+    
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Brand Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Tailwind Config -->
+    <script src="assets/js/tailwind-config.js"></script>
+</head>
+<body class="font-body selection:bg-primary/30 flex flex-col min-h-screen relative overflow-x-hidden">
+
+    <!-- Background Decoration Overlay -->
+    <div class="fixed inset-0 pointer-events-none z-[-1] bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/5 via-background to-background"></div>
+
+    <!-- TopAppBar & Hero Logo Header -->
+    <header class="bg-[#10150b]/80 backdrop-blur-md w-full relative z-50 pb-8 flex flex-col items-center justify-center">
+        <div class="w-full max-w-7xl mx-auto flex justify-between items-center px-6 py-6 relative">
+            <div class="flex items-center z-10 w-10 md:w-12">
+                <a href="index.html" class="material-symbols-outlined text-[#e6d593] cursor-pointer hover:scale-110 transition-transform text-2xl md:text-3xl drop-shadow-[0_0_5px_rgba(230,213,147,0.5)]">arrow_back</a>
+            </div>
+        </div>
+        
+        <div class="text-center flex flex-col items-center animate-fade-in-up w-full px-4">
+            <img src="logo/Logo.png" alt="Bonjour Baku Logo Big" class="w-72 md:w-96 lg:w-[36rem] h-auto object-contain drop-shadow-[0_0_40px_rgba(230,213,147,1)] filter brightness-[1.3] contrast-125 mb-10 transition-transform hover:scale-110 duration-500">
+            <p class="font-label text-on-surface-variant tracking-[0.5em] md:tracking-[1em] text-sm md:text-lg font-bold drop-shadow-[0_0_10px_rgba(224,228,211,0.5)] text-[#e0e4d3]">BONJOUR BAKU</p>
+        </div>
+        
+        <!-- Bottom Line -->
+        <div class="w-full max-w-4xl h-px bg-gradient-to-r from-transparent via-primary/50 to-transparent mt-12 mb-2"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow flex flex-col items-center pt-8 pb-40 px-6 md:px-12 max-w-7xl mx-auto w-full">
+        
+
+
+        <!-- Categories horizontal scroll -->
+        <nav id="category-nav" class="mb-12 overflow-x-auto hide-scrollbar flex space-x-4 w-full max-w-4xl items-start justify-start px-2">
+            <button data-category="all" class="category-btn whitespace-nowrap bg-primary text-on-primary font-label uppercase tracking-widest text-[10px] px-6 py-2.5 rounded-none transition-all">
+                Hamısı
+            </button>
+            <button data-category="drinks" class="category-btn whitespace-nowrap border border-secondary-container text-secondary font-label uppercase tracking-widest text-[10px] px-6 py-2.5 rounded-none hover:bg-secondary-container/20 transition-all">
+                İsti İçkilər
+            </button>
+            <button data-category="salads" class="category-btn whitespace-nowrap border border-secondary-container text-secondary font-label uppercase tracking-widest text-[10px] px-6 py-2.5 rounded-none hover:bg-secondary-container/20 transition-all">
+                Salatlar
+            </button>
+            <button data-category="mains" class="category-btn whitespace-nowrap border border-secondary-container text-secondary font-label uppercase tracking-widest text-[10px] px-6 py-2.5 rounded-none hover:bg-secondary-container/20 transition-all">
+                Əsas Yeməklər
+            </button>
+            <button data-category="desserts" class="category-btn whitespace-nowrap border border-secondary-container text-secondary font-label uppercase tracking-widest text-[10px] px-6 py-2.5 rounded-none hover:bg-secondary-container/20 transition-all">
+                Şirniyyatlar
+            </button>
+        </nav>
+
+        <!-- Menu List (Mock Data) -->
+        <div class="space-y-12 w-full max-w-4xl px-2" id="menu-list">
+            
+            <!-- Item 1 (Main) -->
+            <div data-item-category="mains" class="menu-item cursor-pointer flex items-center space-x-6 border-l border-secondary-container/40 pl-4 group hover:border-primary/50 transition-colors duration-300">
+                <div class="w-24 h-24 md:w-32 md:h-32 flex-shrink-0 relative overflow-hidden bg-surface-container-low rounded-lg shadow-lg">
+                    <img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" data-alt="Gourmet entrecote steak served in a traditional French style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp3job30xwn-vzufSjK754hIglxVR1iMVcwlFm8fil9AsuRyU5C5IgtYJ7s3NMJeJRGNW3i9qJYNKTnjI9y3XB79Y7I4vjf5Q0yD-aJ-Exd6Zuqj8hWq2dcCXr-Mez6e0ff7wu7JvCMOtb_MRUCBjxkvl9C4jcnGv-hPgv4h2-nOGgnozoTHNPH4J1qHwPuM0sibbflo4yuxRywLgjljcWC6nQHyY7E_sxLDtgHY6DlslOAL1qKEUfuwaT3ISvpYuKLEK4Yjec9YHy">
+                </div>
+                <div class="flex-grow">
+                    <div class="flex justify-between items-baseline mb-2">
+                        <h3 class="font-headline text-primary text-lg md:text-xl font-light leading-tight group-hover:drop-shadow-[0_0_5px_rgba(230,213,147,0.5)] transition-all">Entrecôte à la Bordelaise</h3>
+                        <span class="font-label text-primary-container text-sm md:text-base ml-4 font-bold border-b border-primary-container/30">$42.00</span>
+                    </div>
+                    <p class="font-body text-secondary/70 text-sm font-light leading-relaxed max-w-[80%] md:max-w-[70%]">
+                        Traditional French style steak with rich bone marrow sauce.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Item 2 (Main) -->
+            <div data-item-category="mains" class="menu-item cursor-pointer flex items-center space-x-6 border-l border-secondary-container/40 pl-4 group hover:border-primary/50 transition-colors duration-300">
+                <div class="w-24 h-24 md:w-32 md:h-32 flex-shrink-0 relative overflow-hidden bg-surface-container-low rounded-lg shadow-lg">
+                    <img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" data-alt="Traditional Baku style pilaf with vibrant saffron yellow rice" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeI2l26bsbzmXqbRRFKLEbtV4gJ_voVys6uWEkmhY2Nz00cc5yLIvRZckUmRB_6LVcFZ3jQDamewHuHc10bSGUxmNZPHmuwVgGi9DBdUMzC6TV8KCxJ6jt1aaVnxkrok_22baRR7_BzMoQy53iXEFfNYyNiEMi61bY-l1LZrbS_GoF_WPWIEkhV5kg9YJGFUZnT87oTgNhQmi_E_ZDPEmg1-W1lcuiHLakIurHdHnwKw1zEsmkxVVYj4CjE3dyIeNlb02z64Imwa3o">
+                </div>
+                <div class="flex-grow">
+                    <div class="flex justify-between items-baseline mb-2">
+                        <h3 class="font-headline text-primary text-lg md:text-xl font-light leading-tight group-hover:drop-shadow-[0_0_5px_rgba(230,213,147,0.5)] transition-all">Baku Style Plov</h3>
+                        <span class="font-label text-primary-container text-sm md:text-base ml-4 font-bold border-b border-primary-container/30">$38.00</span>
+                    </div>
+                    <p class="font-body text-secondary/70 text-sm font-light leading-relaxed max-w-[80%] md:max-w-[70%]">
+                        Saffron-infused rice with slow-roasted lamb and dried fruits.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Item 3 (Salad) -->
+            <div data-item-category="salads" class="menu-item cursor-pointer flex items-center space-x-6 border-l border-secondary-container/40 pl-4 group hover:border-primary/50 transition-colors duration-300">
+                <div class="w-24 h-24 md:w-32 md:h-32 flex-shrink-0 relative overflow-hidden bg-surface-container-low rounded-lg shadow-lg">
+                    <img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" data-alt="Artistic tuna tartare with vibrant avocado mousse" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSP6PUrcVeEtkTZ_e9-NqsHHMa5Fm7utsLokM3B1W62B-hppYHs9hIPArzbnRKpnblP13hwVoEw4iqd8vHvH__ET1ysoZF5FK0wGEUTgUTfIIa_1lQmhnZ9sfPRvEzFZLN7qbC-EgGppSyS0SpGS506s4doHm9Vbv1N5lWUxWqAWUdPKLbvJHVF7CwIsVOXpYc_p3dLzTRdF520Zx1E0dOS33vB46qgmSTA5kgElSuryUERNw4ABJ63WWQOZS2xhifXDNZSd7ZzIlQ">
+                </div>
+                <div class="flex-grow">
+                    <div class="flex justify-between items-baseline mb-2">
+                        <h3 class="font-headline text-primary text-lg md:text-xl font-light leading-tight group-hover:drop-shadow-[0_0_5px_rgba(230,213,147,0.5)] transition-all">Tuna Tartare</h3>
+                        <span class="font-label text-primary-container text-sm md:text-base ml-4 font-bold border-b border-primary-container/30">$26.00</span>
+                    </div>
+                    <p class="font-body text-secondary/70 text-sm font-light leading-relaxed max-w-[80%] md:max-w-[70%]">
+                        Freshly caught tuna with creamy avocado and citrus zest.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Item 4 (Drink) -->
+            <div data-item-category="drinks" class="menu-item cursor-pointer flex items-center space-x-6 border-l border-secondary-container/40 pl-4 group hover:border-primary/50 transition-colors duration-300">
+                <div class="w-24 h-24 md:w-32 md:h-32 flex-shrink-0 relative overflow-hidden bg-surface-container-low rounded-lg shadow-lg">
+                    <img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" alt="Hot tea" src="logo/pics/BlackTeajfif.jfif">
+                </div>
+                <div class="flex-grow">
+                    <div class="flex justify-between items-baseline mb-2">
+                        <h3 class="font-headline text-primary text-lg md:text-xl font-light leading-tight group-hover:drop-shadow-[0_0_5px_rgba(230,213,147,0.5)] transition-all">Baku Black Tea</h3>
+                        <span class="font-label text-primary-container text-sm md:text-base ml-4 font-bold border-b border-primary-container/30">$8.00</span>
+                    </div>
+                    <p class="font-body text-secondary/70 text-sm font-light leading-relaxed max-w-[80%] md:max-w-[70%]">
+                        Classic brewed intense tea served in Armudu glass with lemon.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Item 5 (Dessert) -->
+            <div data-item-category="desserts" class="menu-item cursor-pointer flex items-center space-x-6 border-l border-secondary-container/40 pl-4 group hover:border-primary/50 transition-colors duration-300">
+                <div class="w-24 h-24 md:w-32 md:h-32 flex-shrink-0 relative overflow-hidden bg-surface-container-low rounded-lg shadow-lg">
+                    <img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" alt="Crème Brûlée" src="logo/pics/Crème Brûlée.jfif">
+                </div>
+                <div class="flex-grow">
+                    <div class="flex justify-between items-baseline mb-2">
+                        <h3 class="font-headline text-primary text-lg md:text-xl font-light leading-tight group-hover:drop-shadow-[0_0_5px_rgba(230,213,147,0.5)] transition-all">Crème Brûlée</h3>
+                        <span class="font-label text-primary-container text-sm md:text-base ml-4 font-bold border-b border-primary-container/30">$14.00</span>
+                    </div>
+                    <p class="font-body text-secondary/70 text-sm font-light leading-relaxed max-w-[80%] md:max-w-[70%]">
+                        French classic vanilla custard with a caramelized sugar crust.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Featured Sommelier Note -->
+            <div class="mt-20 pt-12 border-t border-outline-variant/30 italic text-center w-full">
+                <span class="font-label text-[10px] uppercase tracking-[0.3em] text-on-tertiary-container block mb-4">Chef's Recommendation</span>
+                <p class="font-headline text-on-surface-variant/80 text-base leading-relaxed max-w-sm mx-auto drop-shadow-sm">
+                    "Enjoy our signature dishes paired with our curated selection of vintage Bordeaux wines."
+                </p>
+            </div>
+            
+        </div>
+    </main>
+
+    <!-- BottomNavBar -->
+    <footer class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center py-3 md:py-4 bg-[#10150b]/95 backdrop-blur-lg border-t border-[#335124]/50 tap-highlight-none px-2 shadow-[0_-5px_20px_rgba(0,0,0,0.5)]">
+        <a href="about.html" class="flex flex-col items-center justify-center text-[#e6d593]/70 hover:text-[#e6d593] transition-colors duration-300 group w-1/4">
+            <span class="material-symbols-outlined mb-1 group-hover:-translate-y-1 transition-transform duration-300 drop-shadow-[0_0_3px_rgba(230,213,147,0.3)]">storefront</span>
+            <span class="font-label uppercase tracking-widest text-[7px] sm:text-[9px] md:text-[10px] text-center">Haqqımızda</span>
+        </a>
+        <a href="https://www.google.com/maps/place/BONJOUR+BAKU/@40.391182,49.8443491,751m/data=!3m2!1e3!4b1!4m6!3m5!1s0x40307d3703cbe6bd:0xdaade5bbad8cfc86!8m2!3d40.391182!4d49.846924!16s%2Fg%2F11v0lq15p5?entry=ttu&g_ep=EgoyMDI2MDMyMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" class="flex flex-col items-center justify-center text-[#e6d593]/70 hover:text-[#e6d593] transition-colors duration-300 group w-1/4">
+            <span class="material-symbols-outlined mb-1 group-hover:-translate-y-1 transition-transform duration-300 drop-shadow-[0_0_3px_rgba(230,213,147,0.3)]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+            <span class="font-label uppercase tracking-widest text-[7px] sm:text-[9px] md:text-[10px] text-center">Xəritə</span>
+        </a>
+        <a href="https://www.instagram.com/bonjourbaku_?igsh=MWsxZzVodXFzMWxxMg==" target="_blank" class="flex flex-col items-center justify-center text-[#e6d593]/70 hover:text-[#e6d593] transition-colors duration-300 group w-1/4">
+            <i class="fa-brands fa-instagram text-2xl mb-1 group-hover:-translate-y-1 transition-transform duration-300 drop-shadow-[0_0_3px_rgba(230,213,147,0.3)]"></i>
+            <span class="font-label uppercase tracking-widest text-[7px] sm:text-[9px] md:text-[10px] text-center">Instagram</span>
+        </a>
+        <a href="https://www.tiktok.com/@bonjour.baku?_r=1&_t=ZS-952Z1Iup7lg" target="_blank" class="flex flex-col items-center justify-center text-[#e6d593]/70 hover:text-[#e6d593] transition-colors duration-300 group w-1/4">
+            <i class="fa-brands fa-tiktok text-2xl mb-1 group-hover:-translate-y-1 transition-transform duration-300 drop-shadow-[0_0_3px_rgba(230,213,147,0.3)]"></i>
+            <span class="font-label uppercase tracking-widest text-[7px] sm:text-[9px] md:text-[10px] text-center">TikTok</span>
+        </a>
+    </footer>
+
+    <!-- Food Item Modal -->
+    <div id="food-modal" class="fixed inset-0 z-[80] opacity-0 pointer-events-none transition-opacity duration-300 flex items-center justify-center px-4">
+        <!-- Backdrop -->
+        <div id="food-modal-backdrop" class="absolute inset-0 bg-[#0b1006]/90 backdrop-blur-md"></div>
+        
+        <!-- Modal Content -->
+        <div class="relative bg-[#10150b] border border-[#335124]/50 rounded-2xl md:rounded-3xl shadow-[0_10px_40px_rgba(0,0,0,0.8)] max-w-lg w-full overflow-hidden transform scale-90 transition-transform duration-300 z-10" id="food-modal-content">
+            <!-- Close Button -->
+            <button id="close-food-modal" class="absolute top-4 right-4 z-20 bg-[#10150b]/80 backdrop-blur-sm p-1.5 rounded-full text-[#e6d593] hover:scale-110 hover:bg-[#335124]/50 transition-all drop-shadow-[0_0_5px_rgba(230,213,147,0.3)]">
+                <span class="material-symbols-outlined text-xl md:text-2xl">close</span>
+            </button>
+            
+            <!-- Image -->
+            <div class="w-full h-56 md:h-72 relative">
+                <img id="modal-img" src="" alt="Food Image" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#10150b] via-transparent to-transparent"></div>
+            </div>
+            
+            <!-- Details -->
+            <div class="p-6 md:p-8 -mt-12 relative z-10">
+                <div class="flex justify-between items-end mb-4 border-b border-[#335124]/30 pb-4">
+                    <h2 id="modal-title" class="font-headline text-primary text-2xl md:text-3xl font-light drop-shadow-[0_0_8px_rgba(230,213,147,0.5)]">Title</h2>
+                    <span id="modal-price" class="font-label text-primary-container text-xl md:text-2xl font-bold ml-4 whitespace-nowrap">$0.00</span>
+                </div>
+                <p id="modal-desc" class="font-body text-[#e0e4d3]/80 text-sm md:text-base leading-relaxed mb-6">Description goes here</p>
+                
+                <a href="https://www.google.com/search?q=bonjour+baku&oq=bonjou&gs_lcrp=EgZjaHJvbWUqDAgDECMYJxiABBiKBTIJCAAQRRg7GIAEMgYIARBFGDkyBggCEEUYOzIMCAMQIxgnGIAEGIoFMgwIBBAjGCcYgAQYigUyBggFEEUYPDIGCAYQRRg8MgYIBxBFGD3SAQg1ODQ0ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8&lqi=Cgxib25qb3VyIGJha3VIpa2Cq4K6gIAIWh4QABgAGAEiDGJvbmpvdXIgYmFrdSoECAIQADICYXqSARFmYW1pbHlfcmVzdGF1cmFudA#rlimm=15757503265472576646&lrd=0x40307d3703cbe6bd:0xdaade5bbad8cfc86,3&sv=CAESzQEKuQEStgEKd0FNbjMteVJDTmZSWnZPV3JtQjBzM25BWUdvMFotSm4zbWtnTUN3RXJVVERHdG5XUGFfcHRGTFM4MVZJbUVTSHJLUHJVdVZ0ZUxCVHBUalJkRndWSWpVb2JPV182VjRESnZwWC1GOU9WRVd3RUpVaWY5SThYQno4EhdPb3pHYWV5RU43cVV4YzhQbl95dzhRaxoiQUpLTEZtTFg1RlhSTjh1ajYxX09qNXdpa1I1dGdpb0stURIEODA1MRoBMyoAMAA4AUAAGAAg1LDT7Q1KAhAB" target="_blank" id="modal-action-btn" class="flex items-center justify-center w-full border border-[#e6d593]/50 text-[#e6d593] py-3.5 rounded-xl font-label tracking-widest uppercase text-xs hover:bg-[#335124]/30 hover:border-[#e6d593] hover:text-[#e6d593] transition-all duration-300 font-bold bg-[#10150b]/80 backdrop-blur-sm drop-shadow-[0_0_5px_rgba(230,213,147,0.3)] shadow-[0_4px_15px_rgba(201,185,122,0.1)]">
+                    Şərh əlavə et
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

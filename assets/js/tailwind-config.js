@@ -1,0 +1,72 @@
+tailwind.config = {
+    darkMode: "class",
+    theme: {
+        extend: {
+            colors: {
+                "surface-container-low": "#191d12",
+                "surface-container": "#1d2116",
+                "primary": "#e6d593",
+                "on-tertiary-fixed-variant": "#3e4b31",
+                "outline-variant": "#4a473a",
+                "surface-container-lowest": "#0b1006",
+                "on-primary-fixed": "#221b00",
+                "on-primary": "#3a3000",
+                "outline": "#969082",
+                "on-error-container": "#ffdad6",
+                "on-primary-fixed-variant": "#514613",
+                "surface-variant": "#32362a",
+                "error": "#ffb4ab",
+                "surface-tint": "#d7c686",
+                "secondary-container": "#335124",
+                "tertiary-fixed": "#d8e8c5",
+                "inverse-primary": "#6a5e29",
+                "on-error": "#690005",
+                "background": "#10150b",
+                "on-background": "#e0e4d3",
+                "on-surface": "#e0e4d3",
+                "on-tertiary-container": "#404d34",
+                "surface-bright": "#363b2f",
+                "on-secondary-fixed": "#072100",
+                "on-tertiary": "#28341d",
+                "surface-container-highest": "#32362a",
+                "primary-container": "#c9b97a",
+                "surface-dim": "#10150b",
+                "error-container": "#93000a",
+                "primary-fixed": "#f4e2a0",
+                "on-secondary-container": "#a0c28a",
+                "secondary-fixed": "#c9edb1",
+                "surface": "#10150b",
+                "tertiary": "#cadab8",
+                "surface-container-high": "#272c20",
+                "tertiary-container": "#afbe9e",
+                "secondary": "#aed197",
+                "on-tertiary-fixed": "#131f09",
+                "tertiary-fixed-dim": "#bcccab",
+                "secondary-fixed-dim": "#aed197",
+                "on-surface-variant": "#cdc6b6",
+                "inverse-on-surface": "#2d3226",
+                "on-secondary-fixed-variant": "#314e22",
+                "primary-fixed-dim": "#d7c686",
+                "on-secondary": "#1b370d",
+                "inverse-surface": "#e0e4d3",
+                "on-primary-container": "#544915"
+            },
+            fontFamily: {
+                "headline": ["Noto Serif"],
+                "body": ["Manrope"],
+                "label": ["Manrope"],
+                "action": ["Raleway"]
+            },
+            borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "12px", "full": "9999px" },
+            animation: {
+                'fade-in-up': 'fadeInUp 1s ease-out forwards',
+            },
+            keyframes: {
+                fadeInUp: {
+                    '0%': { opacity: '0', transform: 'translateY(20px)' },
+                    '100%': { opacity: '1', transform: 'translateY(0)' },
+                }
+            }
+        },
+    },
+}

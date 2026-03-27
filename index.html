@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="az" class="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonjour Baku</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;700&family=Manrope:wght@200;300;400;600;800&family=Raleway:wght@300&display=swap"
+        rel="stylesheet">
+
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Brand Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Tailwind Config -->
+    <script src="assets/js/tailwind-config.js"></script>
+</head>
+
+<body class="font-body selection:bg-primary/30 flex flex-col min-h-screen relative overflow-x-hidden">
+
+    <!-- Background Decoration Overlay -->
+    <div
+        class="fixed inset-0 pointer-events-none z-[-1] bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/5 via-background to-background">
+    </div>
+
+    <!-- TopAppBar & Hero Logo Header with Buttons -->
+    <header
+        class="bg-[#10150b]/80 backdrop-blur-md w-full relative z-50 pb-16 flex flex-col items-center justify-center flex-grow">
+        <div class="w-full max-w-7xl mx-auto flex justify-between items-center px-6 py-6 relative">
+            <div class="flex items-center z-10 w-10 md:w-12">
+                <!-- Back button removed from main page -->
+            </div>
+        </div>
+
+        <div class="text-center flex flex-col items-center animate-fade-in-up w-full px-4 mb-8">
+            <img src="logo/Logo.png" alt="Bonjour Baku Logo Big"
+                class="w-72 md:w-96 lg:w-[36rem] h-auto object-contain drop-shadow-[0_0_40px_rgba(230,213,147,1)] filter brightness-[1.3] contrast-125 mb-10 transition-transform hover:scale-110 duration-500">
+            <p
+                class="font-label text-on-surface-variant tracking-[0.5em] md:tracking-[1em] text-sm md:text-lg font-bold drop-shadow-[0_0_10px_rgba(224,228,211,0.5)] text-[#e0e4d3] mb-12">
+                BONJOUR BAKU</p>
+
+            <!-- Action Buttons Section -->
+            <div class="flex flex-row gap-3 md:gap-8 w-full max-w-4xl px-2 md:px-0 z-10 relative">
+
+                <!-- Menu Button -->
+                <a href="menu.html"
+                    class="group flex-1 flex flex-col items-center justify-center bg-[#0D1208]/80 backdrop-blur-sm border-[0.5px] border-[#2D4A1E] rounded-2xl py-6 md:py-12 transition-all duration-500 hover:-translate-y-2 hover:bg-[#1a2e12]/50 hover:border-primary/50 hover:shadow-[0_8px_30px_rgba(201,185,122,0.15)] relative overflow-hidden">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    </div>
+                    <span
+                        class="material-symbols-outlined text-[#e6d593] text-[24px] md:text-[40px] mb-2 md:mb-4 transition-transform duration-500 group-hover:scale-110"
+                        style="font-variation-settings: 'wght' 300;">restaurant</span>
+                    <span
+                        class="font-action font-light uppercase text-[#8A9A6A] text-[9px] md:text-xs tracking-[0.1em] sm:tracking-[0.2em] md:tracking-[0.3em] group-hover:text-primary transition-colors duration-300">Menu</span>
+                </a>
+
+                <!-- Şərh Yaz Button -->
+                <a href="https://www.google.com/search?q=bonjour+baku&oq=bonjou&gs_lcrp=EgZjaHJvbWUqDAgDECMYJxiABBiKBTIJCAAQRRg7GIAEMgYIARBFGDkyBggCEEUYOzIMCAMQIxgnGIAEGIoFMgwIBBAjGCcYgAQYigUyBggFEEUYPDIGCAYQRRg8MgYIBxBFGD3SAQg1ODQ0ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8&lqi=Cgxib25qb3VyIGJha3VIpa2Cq4K6gIAIWh4QABgAGAEiDGJvbmpvdXIgYmFrdSoECAIQADICYXqSARFmYW1pbHlfcmVzdGF1cmFudA#rlimm=15757503265472576646&lrd=0x40307d3703cbe6bd:0xdaade5bbad8cfc86,3&sv=CAESzQEKuQEStgEKd0FNbjMteVJDTmZSWnZPV3JtQjBzM25BWUdvMFotSm4zbWtnTUN3RXJVVERHdG5XUGFfcHRGTFM4MVZJbUVTSHJLUHJVdVZ0ZUxCVHBUalJkRndWSWpVb2JPV182VjRESnZwWC1GOU9WRVd3RUpVaWY5SThYQno4EhdPb3pHYWV5RU43cVV4YzhQbl95dzhRaxoiQUpLTEZtTFg1RlhSTjh1ajYxX09qNXdpa1I1dGdpb0stURIEODA1MRoBMyoAMAA4AUAAGAAg1LDT7Q1KAhAB"
+                    target="_blank"
+                    class="group flex-1 flex flex-col items-center justify-center bg-[#0D1208]/80 backdrop-blur-sm border-[0.5px] border-[#2D4A1E] rounded-2xl py-6 md:py-12 transition-all duration-500 hover:-translate-y-2 hover:bg-[#1a2e12]/50 hover:border-primary/50 hover:shadow-[0_8px_30px_rgba(201,185,122,0.15)] relative overflow-hidden">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    </div>
+                    <span
+                        class="material-symbols-outlined text-[#C9B97A] text-[24px] md:text-[40px] mb-2 md:mb-4 transition-transform duration-500 group-hover:scale-110"
+                        style="font-variation-settings: 'wght' 300;">rate_review</span>
+                    <span
+                        class="font-action font-light uppercase text-[#8A9A6A] text-[9px] md:text-xs tracking-[0.1em] sm:tracking-[0.2em] md:tracking-[0.3em] group-hover:text-primary transition-colors duration-300 text-center">Şərh
+                        Yaz</span>
+                </a>
+
+                <!-- Xəritə Button -->
+                <a href="https://www.google.com/maps/place/BONJOUR+BAKU/@40.391182,49.8443491,751m/data=!3m2!1e3!4b1!4m6!3m5!1s0x40307d3703cbe6bd:0xdaade5bbad8cfc86!8m2!3d40.391182!4d49.846924!16s%2Fg%2F11v0lq15p5?entry=ttu&g_ep=EgoyMDI2MDMyMy4xIKXMDSoASAFQAw%3D%3D"
+                    target="_blank"
+                    class="group flex-1 flex flex-col items-center justify-center bg-[#0D1208]/80 backdrop-blur-sm border-[0.5px] border-[#2D4A1E] rounded-2xl py-6 md:py-12 transition-all duration-500 hover:-translate-y-2 hover:bg-[#1a2e12]/50 hover:border-primary/50 hover:shadow-[0_8px_30px_rgba(201,185,122,0.15)] relative overflow-hidden">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    </div>
+                    <span
+                        class="material-symbols-outlined text-[#C9B97A] text-[24px] md:text-[40px] mb-2 md:mb-4 transition-transform duration-500 group-hover:scale-110"
+                        style="font-variation-settings: 'wght' 300;">location_on</span>
+                    <span
+                        class="font-action font-light uppercase text-[#8A9A6A] text-[9px] md:text-xs tracking-[0.1em] sm:tracking-[0.2em] md:tracking-[0.3em] group-hover:text-primary transition-colors duration-300">Xəritə</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Bottom Line -->
+        <div class="w-full max-w-4xl h-px bg-gradient-to-r from-transparent via-primary/50 to-transparent my-2"></div>
+    </header>
+
+    <!-- BottomNavBar -->
+    <footer
+        class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center py-3 md:py-4 bg-[#10150b]/95 backdrop-blur-lg border-t border-[#335124]/50 tap-highlight-none px-2 shadow-[0_-5px_20px_rgba(0,0,0,0.5)]">
+        <a href="about.html"
+            class="flex flex-col items-center justify-center text-[#e6d593]/70 hover:text-[#e6d593] transition-colors duration-300 group w-1/4">
+            <span
+                class="material-symbols-outlined mb-1 group-hover:-translate-y-1 transition-transform duration-300 drop-shadow-[0_0_3px_rgba(230,213,147,0.3)]">storefront</span>
+            <span
+                class="font-label uppercase tracking-widest text-[7px] sm:text-[9px] md:text-[10px] text-center">Haqqımızda</span>
+        </a>
+        <a href="https://www.google.com/maps/place/BONJOUR+BAKU/@40.391182,49.8443491,751m/data=!3m2!1e3!4b1!4m6!3m5!1s0x40307d3703cbe6bd:0xdaade5bbad8cfc86!8m2!3d40.391182!4d49.846924!16s%2Fg%2F11v0lq15p5?entry=ttu&g_ep=EgoyMDI2MDMyMy4xIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            class="flex flex-col items-center justify-center text-[#e6d593]/70 hover:text-[#e6d593] transition-colors duration-300 group w-1/4">
+            <span
+                class="material-symbols-outlined mb-1 group-hover:-translate-y-1 transition-transform duration-300 drop-shadow-[0_0_3px_rgba(230,213,147,0.3)]"
+                style="font-variation-settings: 'FILL' 1;">location_on</span>
+            <span
+                class="font-label uppercase tracking-widest text-[7px] sm:text-[9px] md:text-[10px] text-center">Xəritə</span>
+        </a>
+        <a href="https://www.instagram.com/bonjourbaku_?igsh=MWsxZzVodXFzMWxxMg==" target="_blank"
+            class="flex flex-col items-center justify-center text-[#e6d593]/70 hover:text-[#e6d593] transition-colors duration-300 group w-1/4">
+            <i
+                class="fa-brands fa-instagram text-2xl mb-1 group-hover:-translate-y-1 transition-transform duration-300 drop-shadow-[0_0_3px_rgba(230,213,147,0.3)]"></i>
+            <span
+                class="font-label uppercase tracking-widest text-[7px] sm:text-[9px] md:text-[10px] text-center">Instagram</span>
+        </a>
+        <a href="https://www.tiktok.com/@bonjour.baku?_r=1&_t=ZS-952Z1Iup7lg" target="_blank"
+            class="flex flex-col items-center justify-center text-[#e6d593]/70 hover:text-[#e6d593] transition-colors duration-300 group w-1/4">
+            <i
+                class="fa-brands fa-tiktok text-2xl mb-1 group-hover:-translate-y-1 transition-transform duration-300 drop-shadow-[0_0_3px_rgba(230,213,147,0.3)]"></i>
+            <span
+                class="font-label uppercase tracking-widest text-[7px] sm:text-[9px] md:text-[10px] text-center">TikTok</span>
+        </a>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
